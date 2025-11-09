@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <style>
+        .mc{
+            display: flex;
+            width: 150px;
+            border: 1px inset;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 10px;
+            font-family: algerian;
+            font-size: 40px;
+            position: absolute;
+            right: 0%;
+            color: white;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="mc" id="m1">
+         
+    </div>
+    <script>
+        function time(){
+            var date=new Date();
+            var hr=date.getHours();
+            var min=date.getMinutes();
+            var sec=date.getSeconds();
+            document.getElementById('m1').innerHTML=hr+":"+min+":"+sec;
+        }
+        setInterval(time,1000);
+    </script>
+    
+</body>
+</html>
